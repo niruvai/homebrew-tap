@@ -1,0 +1,11 @@
+# Nirob Islam's Homebrew Tap
+
+```bash
+brew install --cask niruvai/tap/netspeed-pro
+```
+
+| Cask | Description |
+|---|---|
+| [`netspeed-pro`](https://github.com/niruvai/netspeed-pro) | Live internet speed, per-app usage, Wi-Fi signal and speed tests in the Mac menu bar |
+
+The cask always installs the latest GitHub release, and the app updates itself after that.
